@@ -9,7 +9,7 @@
 ╚══════╝╚═╝  ╚═╝ ╚═════╝ ╚═╝     ╚══════╝╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝   ╚═╝   
 ```
 
-# 🪐 NASA Exoplanet Habitability Scorer
+#  NASA Exoplanet Habitability Scorer
 
 ### *A SQL Data Engineering & Astrobiology Case Study*
 
@@ -32,7 +32,7 @@
 
 ---
 
-## 🌌 What Is This?
+##  What Is This?
 
 This project is a **fully functional Exoplanet Habitability Scoring Engine** — built entirely in SQL — that ingests real observational data from NASA's Planetary Systems Composite Parameters archive and ranks every known exoplanet by its potential to host life.
 
@@ -42,7 +42,7 @@ This project exists to prove one thing: **SQL is not just for business reporting
 
 ---
 
-## 🚀 Key Findings at a Glance
+##  Key Findings at a Glance
 
 | Metric | Value |
 |--------|-------|
@@ -55,7 +55,7 @@ This project exists to prove one thing: **SQL is not just for business reporting
 
 ---
 
-## 🏆 Top 5 Most Habitable Exoplanets
+##  Top 5 Most Habitable Exoplanets
 
 | Rank | Planet | Score | Classification |
 |------|--------|-------|----------------|
@@ -67,7 +67,7 @@ This project exists to prove one thing: **SQL is not just for business reporting
 
 ---
 
-## 🧬 The Scoring Algorithm
+##  The Scoring Algorithm
 
 Each planet is evaluated on **5 independent dimensions**, for a maximum total of **100 points**:
 
@@ -75,19 +75,19 @@ Each planet is evaluated on **5 independent dimensions**, for a maximum total of
 ┌─────────────────────┬──────────┬────────────────────────────────────────────┐
 │ Dimension           │ Max Pts  │ Criteria                                   │
 ├─────────────────────┼──────────┼────────────────────────────────────────────┤
-│ 🌍 Planet Size      │   20 pts │ 0.8–1.5 Earth radii = 20 pts (rocky,      │
-│                     │          │ atmosphere-capable)                         │
+│ 🌍 Planet Size      │   20 pts │ 0.8–1.5 Earth radii = 20 pts (rocky,       │
+│                     │          │ atmosphere-capable)                        │
 ├─────────────────────┼──────────┼────────────────────────────────────────────┤
-│ 🌡️ Temperature      │   25 pts │ 260–320 K = 25 pts (liquid water sweet     │
-│                     │          │ spot near 290 K)                            │
+│ 🌡️ Temperature      │   25 pts │ 260–320 K = 25 pts (liquid water sweet    │
+│                     │          │ spot near 290 K)                           │
 ├─────────────────────┼──────────┼────────────────────────────────────────────┤
 │ 🔄 Habitable Zone   │   25 pts │ Inside HZ = 25 pts; within 15% of edge    │
-│    Orbit            │          │ = 12 pts                                    │
+│    Orbit            │          │ = 12 pts                                   │
 ├─────────────────────┼──────────┼────────────────────────────────────────────┤
 │ ⭐ Star Stability    │   20 pts │ G/K-type stars (4000–7000 K,              │
 │                     │          │ 0.5–1.4 solar masses) = 20 pts             │
 ├─────────────────────┼──────────┼────────────────────────────────────────────┤
-│ 📡 Distance         │   10 pts │ <20 pc = 10 pts; <100 pc = 7 pts;         │
+│ 📡 Distance         │   10 pts │ <20 pc = 10 pts; <100 pc = 7 pts;          │
 │    from Earth       │          │ <500 pc = 4 pts (follow-up feasibility)    │
 └─────────────────────┴──────────┴────────────────────────────────────────────┘
 ```
@@ -103,7 +103,7 @@ Score  0–39   ████░░░░░░  🔴 UNINHABITABLE          → 
 
 ---
 
-## 🗄️ Database Schema
+##  Database Schema
 
 The database is designed in **Third Normal Form (3NF)** — star attributes are stored once and referenced by all associated planets via foreign keys, mirroring industry-standard data warehouse patterns.
 
@@ -134,7 +134,7 @@ habitable_zone (3,713 rows)              habitability_scores
 
 ---
 
-## ⚙️ SQL Techniques Demonstrated
+##  SQL Techniques Demonstrated
 
 This project is designed as a **portfolio piece** showcasing advanced SQL competencies applied to a real scientific problem:
 
@@ -152,7 +152,7 @@ This project is designed as a **portfolio piece** showcasing advanced SQL compet
 
 ---
 
-## 📊 Visualisations
+##  Visualisations
 
 Five charts were produced in Python (Matplotlib + Seaborn) directly from MySQL query output:
 
@@ -305,8 +305,8 @@ All data sourced from the **NASA Exoplanet Archive** — specifically the *Plane
 **Indraneel Bose**
 *SQL Developer | Data Engineering Portfolio Project*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yourusername)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/indraneel009)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kaun-neel)
 
 ---
 
